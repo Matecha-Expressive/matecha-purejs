@@ -1,4 +1,4 @@
-# Matecha 🧉 Expressive Web — Component Catalog
+# Matecha  Expressive Web — Component Catalog
 
 Version **4.0.0** · Component name **MateCha** · Baseline `@material/web` 2.5.0
 
@@ -21,7 +21,7 @@ If your site already uses `@material/web`, swap the import and your markup keeps
 Add one script tag. Loading the module registers every element and defines `window.MateCha`.
 
 ```html
-<script type="module" src="https://cdn.jsdelivr.net/gh/PolandBallHub-Operator/mateui-expressive@main/matecha-4.0.0_B-all.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/gh/Matecha-Expressive/matecha-purejs@main/matecha-4.0.0-all.js"></script>
 ```
 
 Then use the components like any HTML element.
